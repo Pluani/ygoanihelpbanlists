@@ -895,6 +895,7 @@ Beautiful Headhuntress
 Beautunaful Princess
 Beaver Warrior
 Beaver Warrior (Duel Links Rush Duel)
+Beaver Warrior on the March
 Beckoned by the World Chalice
 Beckoning Light
 Bee List Soldier
@@ -1189,6 +1190,7 @@ BM-4 Blast Spider
 Boar Soldier
 Bokoichi the Freightening Car
 Bolt Escargot
+Bolt Gryphon
 Bolt Penguin
 Bombardment Beetle
 Bombing Bird
@@ -1558,6 +1560,9 @@ Centur-Ion Primera
 Centur-Ion Primera Primus
 Centur-Ion Trudea
 Centur-Ion True Awakening
+Ceremonial Gate
+Ceremonial Knight
+Ceremonial Sorcerer
 Ceremonial Token
 Cerulean Sacred Phoenix of Nephthys
 Cerulean Skyfire
@@ -1620,6 +1625,7 @@ Chaos Seed
 Chaos Sorcerer
 Chaos Summoning Beast
 Chaos Trap Hole
+Chaos Winged Dragon
 Chaos Zone
 Charcoal Inpachi
 Charged-Up Heraldry
@@ -3945,6 +3951,7 @@ Flash Charge Dragon
 Flash Fusion
 Flash Knight
 Flash of the Forbidden Spell
+Flash Voltchick
 Flavor Inspector
 Flawless Perfection of the Tenyi
 Flelf
@@ -4300,8 +4307,8 @@ Gamble
 Gambler of Legend
 Gameciel, the Sea Turtle Kaiju
 Gamma The Electromagnet Warrior
-Gamma the Magnet Warrior
 Gamma The Magnet Warrior
+Gamma the Magnet Warrior
 Gamushara
 Ganbara Knight
 Ganbara Lancer
@@ -4895,6 +4902,7 @@ Grenosaurus Giga-Cannon
 Grid Sweeper
 Griffore
 Griffore (Duel Links Rush Duel)
+Griffore the Beckoner of Light
 Griggle
 Ground Attacker Bugroth
 Ground Spider
@@ -5328,6 +5336,7 @@ Hyper Psychic Blaster/Assault Mode
 Hyper Psychic Riser
 Hyperspeed
 Hyperstrike Dragon Dragiastar F
+Hyperstrike Dragon Dragiastar IF
 Hyper Synchron
 Hypnocorn
 Hypnosister
@@ -6170,7 +6179,10 @@ Lightning Conger
 Lightning Punisher
 Lightning Storm
 Lightning Tricorn
+Lightning Voltcharge
 Lightning Voltcondor
+Lightning Volteagle
+Lightning Voltkite
 Lightning Vortex
 Lightning Warrior
 Light of Destruction
@@ -6610,8 +6622,8 @@ Mammoth Graveyard
 Mammoth Graveyard (Duel Links Rush Duel)
 Mamonaka the Vaylantz United
 Man-Eater Bug
-Man-eating Black Shark
 Man-Eating Black Shark
+Man-eating Black Shark
 Man-Eating Plant
 Man-Eating Treasure Chest
 Man-Thro' Tro'
@@ -8168,6 +8180,18 @@ Planet Pollutant Virus
 Plant Food Chain
 Plant Token
 Plasma Ball
+Plasmatic Model Braun
+Plasmatic Model Docking
+Plasmatic Model Lenoir
+Plasmatic Model Maintenance
+Plasmatic Model Play
+Plasmatic Model Rising Braun
+Plasmatic Model Rising Lenoir
+Plasmatic Model Rising Risteler
+Plasmatic Model Risteler
+Plasmatic Model Smart Owl
+Plasmatic Model Sonic Horse
+Plasmatic Model Universe Glider
 Plasma Warrior Eitom
 Plaster Scout
 Platnidon
@@ -8302,6 +8326,7 @@ Preparation of Rites
 Prepare to Strike Back
 Prevention Star
 Prevent Rat
+Priage of the Shooting Star
 Prickle Fairy
 Prideful Roar
 Pride of the Weak
@@ -8596,6 +8621,7 @@ Rapid Warrior
 Raptor's Gust
 Raptor's Ultimate Mace
 Raptor Wing Strike
+Rare Dragorite
 Rare Fish
 Raregold Armor
 Rare Metal Dragon
@@ -9706,8 +9732,8 @@ Solar Recharge
 Solar Wind Jammer
 Solciere, the Radiant Skysavior
 Soldier Dragons
-Soldier Gaia the Fierce Knight
 Soldier Gaia The Fierce Knight
+Soldier Gaia the Fierce Knight
 Soleil, the Fairy of Skysavior
 Solemn Authority
 Solemn Scolding
@@ -9790,6 +9816,7 @@ Sparkle the Hyper Assistant
 Sparkle the Super Assistant
 Sparks
 Sparks (Duel Links Rush Duel)
+Spark Voltegg
 Spatial Collapse
 Spawn Alligator
 Speaker for the Ice Barriers
@@ -10645,6 +10672,7 @@ The Dark Magicians
 The Deep Grave
 The Despair Uranus
 The Door of Destiny
+The Draco
 The Dragon
 The Dragon's Bead
 The Dragon Dwelling in the Cave
@@ -10858,6 +10886,7 @@ Thunderbeetle Bassdrum
 Thunderbeetle Boost
 Thunderbeetle Highhat
 Thunderbeetle Snare
+Thunderbold of Resonant Thunder
 Thunder Cavalry Triggerdrago
 Thunderclap Skywolf
 Thunder Crash
