@@ -1014,6 +1014,7 @@ Black Luster Soldier - Legendary Swordsman
 Black Luster Soldier - Sacred Soldier
 Black Luster Soldier - Super Soldier
 Black Magic Ritual
+Black Magic Ritual (Duel Links Rush Duel)
 Black Mamba
 Black Metal Dragon
 Black Pendant
@@ -1636,6 +1637,7 @@ Charging Remora
 Charioteer of Prophecy
 Charm of Shabti
 Charubin the Fire Knight
+Chashooting Star
 Checkmate
 Cheepcheepcheep
 Chef's Special Recipe
@@ -1920,6 +1922,7 @@ Cosmic Cyclone
 Cosmic Flare
 Cosmic Fortress Gol'gar
 Cosmic Horror Gangi'el
+Cosmic String Noodryad
 Cosmo Brain
 Cosmo Predictor
 Cosmo Queen
@@ -4292,6 +4295,7 @@ Galaxy Soldier
 Galaxy Stealth Dragon
 Galaxy Storm
 Galaxy Summoner
+Galaxy Topping Troll
 Galaxy Trance
 Galaxy Tyranno
 Galaxy War Drake
@@ -4307,8 +4311,8 @@ Gamble
 Gambler of Legend
 Gameciel, the Sea Turtle Kaiju
 Gamma The Electromagnet Warrior
-Gamma the Magnet Warrior
 Gamma The Magnet Warrior
+Gamma the Magnet Warrior
 Gamushara
 Ganbara Knight
 Ganbara Lancer
@@ -6495,6 +6499,7 @@ Magician's Valkyria
 Magician's Valkyria (Duel Links Rush Duel)
 Magician Navigation
 Magician of Black Chaos
+Magician of Black Chaos (Duel Links Rush Duel)
 Magician of Chaos
 Magician of Dark Illusion
 Magician of Faith
@@ -6622,8 +6627,8 @@ Mammoth Graveyard
 Mammoth Graveyard (Duel Links Rush Duel)
 Mamonaka the Vaylantz United
 Man-Eater Bug
-Man-eating Black Shark
 Man-Eating Black Shark
+Man-eating Black Shark
 Man-Eating Plant
 Man-Eating Treasure Chest
 Man-Thro' Tro'
@@ -7804,6 +7809,7 @@ Ostinato
 Otherworld - The "A" Zone
 Otohime
 Otoshidamashi
+Outer Space
 Out of the Blue
 Outrigger Extension
 Outstanding Dog Marron
