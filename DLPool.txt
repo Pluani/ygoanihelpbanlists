@@ -911,6 +911,7 @@ Beetrooper Light Flapper
 Beetrooper Scale Bomber
 Beetrooper Scout Buggy
 Beetrooper Sting Lancer
+Beginning Cold the Swift Noodle Ninja
 Beginning Knight
 Beginning of Heaven and Earth
 Begone, Knave!
@@ -998,6 +999,7 @@ Black Cat-astrophe
 Black Dragon's Chick
 Black Dragon's Chick (Duel Links Rush Duel)
 Black Dragon Collapserpent
+Black Dragon Knight
 Black Dragon Ninja
 Black Feather Beacon
 Blackfeather Darkrage Dragon
@@ -1189,6 +1191,7 @@ Blue Thunder T-45
 Blustering Winds
 BM-4 Blast Spider
 Boar Soldier
+Bobbleheader
 Bokoichi the Freightening Car
 Bolt Escargot
 Bolt Gryphon
@@ -2625,6 +2628,7 @@ Dentacle the Parasitic Extraterrestrial
 Depth Amulet
 Depth Shark
 Descendant of Titans
+Descending Dragon of Clear Water
 Descending Lost Star
 Des Counterblow
 Des Croaking
@@ -3006,7 +3010,11 @@ Draco Masters of the Tenyi
 Draconnection
 Draconnet
 Dracoon Lamp
+Draco the Fawning
+Draco the Healer
+Draco the Rider
 Draco the Tiny
+Draco the Wounded
 Dragard
 Dragged Down into the Grave
 Draghig, Malebranche of the Burning Abyss
@@ -3014,6 +3022,7 @@ Dragodies, the Empowered Warrior
 Dragon's Fighting Spirit
 Dragon's Fortitude
 Dragon's Gunfire
+Dragon's Hail
 Dragon's Inferno
 Dragon's Mirror
 Dragon's Peak
@@ -3798,6 +3807,7 @@ Fenghuang
 Fengsheng Mirror
 Fenrir
 Fenriritter Sol
+Feptanix Dragon
 Feral Imp
 Feral Imp (Duel Links Rush Duel)
 Ferocious Flame Swordsman
@@ -5335,6 +5345,7 @@ Hyper Engine Vast Vulcan [L]
 Hyper Engine Vast Vulcan [R]
 Hyper Galaxy
 Hyper Hammerhead
+Hypernova
 Hyper Psychic Blaster
 Hyper Psychic Blaster/Assault Mode
 Hyper Psychic Riser
@@ -5417,6 +5428,7 @@ Ill Witch
 Imaginary Actor
 Imaginary Arc Actor
 Imaginary Arc Surge
+Imaginary Arc Tower
 Imaginary Arc Turbo
 Imaginary Arc Turnback
 Imaginary Leading Actor
@@ -6627,8 +6639,8 @@ Mammoth Graveyard
 Mammoth Graveyard (Duel Links Rush Duel)
 Mamonaka the Vaylantz United
 Man-Eater Bug
-Man-Eating Black Shark
 Man-eating Black Shark
+Man-Eating Black Shark
 Man-Eating Plant
 Man-Eating Treasure Chest
 Man-Thro' Tro'
@@ -7213,6 +7225,7 @@ Mother Spider
 Motivating Captain
 Moult Token
 Mountain
+Mountain (Duel Links Rush Duel)
 Mountain Warrior
 Mount Sylvania
 Mozarta the Melodious Maestra
@@ -8227,6 +8240,7 @@ Polymerization
 Polymerization (Duel Links alternate password)
 Polymerization (Duel Links Rush Duel)
 Pop-Up
+Porcupine Dragon
 Portable Battery Pack
 Poseidon Wave
 Poseidra, the Atlantean Dragon
@@ -8332,6 +8346,7 @@ Preparation of Rites
 Prepare to Strike Back
 Prevention Star
 Prevent Rat
+Priage of the Shimmering Shooting Star
 Priage of the Shooting Star
 Prickle Fairy
 Prideful Roar
@@ -8940,6 +8955,7 @@ Ritual Sealing
 Ritual Weapon
 Ritzy King Rex
 Road Magic - Explosion
+Road Magic - Tectonic Shift
 Road Magic - Tempest
 Roadstar Gladimagia
 Road Synchron
@@ -9030,6 +9046,7 @@ Royal Rebel's Growl
 Royal Rebel's Hard Rock
 Royal Rebel's Heavy Metal
 Royal Rebel's Invasion
+Royal Rebel's No Wave
 Royal Rebel's Phaser
 Royal Rebel's Progrock
 Royal Rebel's Rocker
@@ -9270,6 +9287,7 @@ Screams of the Branded
 Screw Armadillo
 Screwmadillo
 Scroll of Bewitchment
+Scroll of Salutation
 Scrounging Goblin
 Scrubbing Santa Cloth
 Scrum Force
@@ -9331,6 +9349,7 @@ Seedchrotron Brusselun
 Seed of Deception
 Seed of Flame
 Seed Token
+Seeker of the Shrine
 Seismic Crasher
 Seismic Shockwave
 Seiyaryu
@@ -9738,8 +9757,8 @@ Solar Recharge
 Solar Wind Jammer
 Solciere, the Radiant Skysavior
 Soldier Dragons
-Soldier Gaia The Fierce Knight
 Soldier Gaia the Fierce Knight
+Soldier Gaia The Fierce Knight
 Soleil, the Fairy of Skysavior
 Solemn Authority
 Solemn Scolding
@@ -10661,6 +10680,7 @@ The Big Saturn
 The Bistro Butcher
 The Black Stone of Legend
 The Blazing Mars
+The Block
 The Bystial Alba Los
 The Bystial Lubellion
 The Calculator
@@ -10833,6 +10853,7 @@ The Thing in the Crater
 The Thing In the Purple Mirror
 The Thing That Hides in the Mud
 The Third Sarcophagus
+The Three Cavalteers
 The Transmigration Prophecy
 The Traveler and the Burning Abyss
 The Tricky
@@ -11874,6 +11895,7 @@ White Veil
 Wicked-Breaking Flamberge - Baou
 Wicked Acolyte Chilam Sabak
 Wicked Dragon with the Ersatz Head
+Wicked Fadrawl
 Wicked Plant Token
 Wicked Rebirth
 Wicked Token
