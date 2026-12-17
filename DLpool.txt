@@ -5780,6 +5780,7 @@ Jurrac Tyrannus
 Jurrac Velo
 Jurrac Velphito
 Jurraegg Token
+Juspell Wizard
 Just Desserts
 Justi-Break
 Justice Bringer
@@ -6639,8 +6640,8 @@ Mammoth Graveyard
 Mammoth Graveyard (Duel Links Rush Duel)
 Mamonaka the Vaylantz United
 Man-Eater Bug
-Man-eating Black Shark
 Man-Eating Black Shark
+Man-eating Black Shark
 Man-Eating Plant
 Man-Eating Treasure Chest
 Man-Thro' Tro'
