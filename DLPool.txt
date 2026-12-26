@@ -6240,6 +6240,7 @@ Link Burst
 Link Disciple
 Linkerbell
 Linker the Dimensional Protector
+Linker the Dimension Defender
 Link Hole
 Link Infra-Flier
 Link Party
@@ -6641,8 +6642,8 @@ Mammoth Graveyard
 Mammoth Graveyard (Duel Links Rush Duel)
 Mamonaka the Vaylantz United
 Man-Eater Bug
-Man-Eating Black Shark
 Man-eating Black Shark
+Man-Eating Black Shark
 Man-Eating Plant
 Man-Eating Treasure Chest
 Man-Thro' Tro'
@@ -6735,6 +6736,7 @@ Master Monk
 Master of Chaos
 Master of Ham
 Master of Horizon
+Master of Horizons
 Master of Oz
 Master of the Flaming Dragonswords
 Master of the Sevens Road
