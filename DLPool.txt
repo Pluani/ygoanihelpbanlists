@@ -136,6 +136,7 @@ Agent Mismatch
 Agent Mistake
 Agido
 A Hero Emerges
+Aileron
 Air Armor Ninja
 Air Cracking Storm
 Air Eater
@@ -645,6 +646,7 @@ Assault Slash
 Assault Spirits
 Assault Teleport
 Assault Wyvern
+Astellar of the White Forest
 Astra Ghouls
 Astral Barrier
 Astraltopia
@@ -930,6 +932,7 @@ Berfomet the Mythical King of Phantom Beasts
 Berlineth the Firestorm Vassal
 Berry Bassist
 Berry Magician Girl
+Berserk Archfiend
 Berserk Dragon
 Berserker Colosseum
 Berserker Crush
@@ -943,6 +946,7 @@ Beta Burn Dragon
 Beta The Electromagnet Warrior
 Beta The Magnet Warrior
 Betrayer of Peace
+Beware the White Forest
 Beyond the Pendulum
 Bickuribox
 Bicorn Re'em
@@ -1810,6 +1814,7 @@ Collected Power
 Colosseum - Cage of the Gladiator Beasts
 Column Switch
 Combination Attack
+Combined Maneuver - Engage Zero!
 Combo Fighter
 Combo Master
 Combustion Crisis
@@ -2743,7 +2748,9 @@ Dharc the Dark Charmer
 Dharc the Dark Charmer, Gloomy
 Dharma-Eye Magician
 Dharma Cannon
+Diabell, Queen of the White Forest
 Diabellstar the Black Witch
+Diabellze the Original Sinkeeper
 Diabolantis the Menacing Mantis
 Diabolic King Beetle
 Diabolos, King of the Abyss
@@ -2901,6 +2908,7 @@ Dododo Witch
 Doggy Diver
 Dogking
 Dogmatika Adin, the Enlightened
+Dogmatika Alba Zoa
 Dogmatika Ashiyan
 Dogmatikacism
 Dogmatika Ecclesia, the Virtuous
@@ -2909,6 +2917,7 @@ Dogmatika Fleurdelis, the Knighted
 Dogmatika Genesis
 Dogmatikalamity
 Dogmatikamacabre
+Dogmatikamatrix
 Dogmatika Maximus
 Dogmatika Nation
 Dogmatika Nexus
@@ -2932,6 +2941,7 @@ Dolphin's Treasure Chest
 Doma The Angel of Silence
 Doma the Talismanic Master
 Domino Effect
+Dominus Purge
 Donpa, Marksman Fur Hire
 Don Turtle
 Don Zaloog
@@ -3431,6 +3441,7 @@ El Shaddoll Grysta
 El Shaddoll Shekhinaga
 El Shaddoll Wendigo
 El Shaddoll Winda
+Elzette of the White Forest
 Ember the Hyper Assistant
 Ember the Super Assistant
 Emblema Oath
@@ -3495,6 +3506,10 @@ Ensembullfighter the Music Fiend
 EN Shuffle
 Envoy of Chaos
 EN Wave
+Epurrely Beauty
+Epurrely Happiness
+Epurrely Noir
+Epurrely Plump
 Equipment of Ascension
 Equip Shot
 Eradicating Aerosol
@@ -3513,6 +3528,7 @@ Esper Girl
 Eternal Bond
 Eternal Dread
 Eternal Drought
+Eternal Favorite
 Eternal Galactica Oblivion
 Eternal Galaxy
 Eternal Rest
@@ -3684,6 +3700,8 @@ Explossum
 Expressroid
 ExPress Train
 Express Train Trolley Olley
+Expurrely Happiness
+Expurrely Noir
 Exterio's Fang
 Extinction on Schedule
 EXTINGUISH!
@@ -4548,8 +4566,8 @@ Giftarist
 Gift Exchange
 Gift Fiend Token
 Gift of the Martyr
-Gift of the Mystical Elf
 Gift of The Mystical Elf
+Gift of the Mystical Elf
 Giga-Tech Wolf
 Giga-Tech Wolf (Duel Links Rush Duel)
 Giga Gagagigo
@@ -4923,6 +4941,7 @@ Ground Spider
 Ground Xeno
 Groza, Tyrant of Thunder
 Gruesome Goo
+Gruesome Grave Squirmer
 Gryphon's Feather Duster
 Gryphon Wing
 Guard Dog
@@ -6642,8 +6661,8 @@ Mammoth Graveyard
 Mammoth Graveyard (Duel Links Rush Duel)
 Mamonaka the Vaylantz United
 Man-Eater Bug
-Man-eating Black Shark
 Man-Eating Black Shark
+Man-eating Black Shark
 Man-Eating Plant
 Man-Eating Treasure Chest
 Man-Thro' Tro'
@@ -6767,6 +6786,7 @@ Mathmech Sigma
 Mathmech Subtraction
 Mathmech Superfactorial
 Matriarch of Nephthys
+Mature Chronicle
 Mausoleum of the Emperor
 Mausoleum of White
 Mavelus
@@ -6907,6 +6927,7 @@ Mental Seeker
 Meotoko
 Meowseclick
 Merciful Machine Angel
+Mereologic Aggregator
 Merlin
 Mermaid Archer
 Mermaid Knight
@@ -7273,6 +7294,7 @@ Mutant Mindmaster
 Mutually Affured Destruction
 Muzurhythm the String Djinn
 My Body as a Shield
+My Friend Purrely
 Mysterious Guard
 Mysterious Puppeteer
 Mysterious Triangle
@@ -7454,6 +7476,7 @@ Neo Flamvell Origin
 Neo Flamvell Sabre
 Neo Flamvell Shaman
 Neo Galaxy-Eyes Photon Dragon
+Neo Kaiser Sea Horse
 Neo Plandish
 Neos Force
 Neos Fusion
@@ -7488,8 +7511,10 @@ Nightmare's Steelcage
 Nightmare Apprentice
 Nightmare Horse
 Nightmare Magician
+Nightmare Pain
 Nightmare Penguin
 Nightmare Scorpion
+Nightmare Throne
 Nightmare Wheel
 Night Papilloperative
 Night Vision the Phantom Pigeon
@@ -8182,6 +8207,7 @@ Pikeru's Second Sight
 Pile Armed Dragon
 Pilgrim of the Ice Barrier
 Pilica, Descendant of Gusto
+Pillar of the Future - Cyanos
 Pinch Hopper
 Pinch Hopper (Duel Links Rush Duel)
 Pineapple Blast
@@ -8404,6 +8430,7 @@ Proto-Cyber Dragon
 Proto-Cyber Dragon (Duel Links Rush Duel)
 Protocol Gardna
 Proton Blast
+Prototype Sky Striker Ace - Amatsu
 Protron
 Proxy Dragon
 Proxy F Magician
@@ -8474,6 +8501,14 @@ Puppet Ritual
 Puppet Shark
 Puralis, the Purple Pyrotile
 Purge Ray
+Purrely
+Purrely Delicious Memory
+Purrelyeap!?
+Purrely Happy Memory
+Purrelyly
+Purrely Pretty Memory
+Purrely Sharely!?
+Purrely Sleepy Memory
 Pursuit Chaser
 Purushaddoll Aeon
 Putrid Pudding Body Buddies
@@ -8664,6 +8699,7 @@ Ray & Temperature
 Ray of Hope
 Razor Lizard
 RB Dragophone
+Rciela, Sinister Soul of the White Forest
 Re
 Re-Cover
 Re-dyce-cle
@@ -8971,6 +9007,7 @@ Roaring Firestorm Volcalize Phoenix (L)
 Roaring Firestorm Volcalize Phoenix (R)
 Roaring Ocean Snake
 Roaring Soul
+Roar of the Blue-Eyed Dragons
 Roar of the Earthbound Immortal
 Robbin' Goblin
 Robbin' Zombie
@@ -9061,6 +9098,7 @@ Royal Surrender
 Royal Swamp Eel
 Royal Writ of Taxation
 Rubic, Malebranche of the Burning Abyss
+Rucia of the White Forest
 Ruddy Rose Dragon
 Ruddy Rose Witch
 Rude Kaiser
@@ -9127,8 +9165,11 @@ Saffira, Dragon Queen of the Voiceless Voice
 Saffira, Queen of Dragons
 Saga of the Dragon Emperor
 Sage's Stone
+Sage of Benevolence - Ciela
 Sage of Silence
 Sage of Stillness
+Sage of Strength - Akash
+Sage of Wisdom - Himmel
 Sage with Eyes of Blue
 Saggi the Dark Clown
 Saion the Vaylantz Archer
@@ -9174,6 +9215,7 @@ Salvage Warrior
 Samba Zombie Rio
 Samsara
 Samsara, Dragon of Rebirth
+Samsara D Lotus
 Samsara Kaiser
 Samsara Lotus
 Samurai Cavalry of Reptier
@@ -9592,6 +9634,7 @@ Silent Wolf Calupo
 Silhouhatte Trick
 Silpheed
 Silver's Cry
+Silvera, Wolf Tamer of the White Forest
 Silver Bow and Arrow
 Silver Fang
 Silver Fang (Duel Links Rush Duel)
@@ -9603,6 +9646,7 @@ Silver Seyfert
 Silvervine Senri
 Silver Wing
 Silver Wolf
+Silvy of the White Forest
 SIMM Tablir
 Simorgh, Bird of Ancestry
 Simorgh, Bird of Beginning
@@ -9615,8 +9659,10 @@ Simorgh Onslaught
 Simultaneous Loss
 Sinful Spoils of Betrayal - Silvera
 Sinful Spoils of Doom - Rciela
+Sinful Spoils of Slumber - Morrian
 Sinful Spoils of Subversion - Snake-Eye
 Sinful Spoils Struggle
+Sinful Spoils Subdual
 Single Purchase
 Sinister Seeds
 Sinister Seed Token
@@ -9695,11 +9741,13 @@ Sky Striker Ace - Raye
 Sky Striker Ace - Roze
 Sky Striker Ace - Shizuku
 Sky Striker Ace - Zeke
+Sky Striker Ace = Zero
 Sky Striker Airspace - Area Zero
 Sky Striker Maneuver - Afterburners!
 Sky Striker Maneuver - Jamming Waves!
 Sky Striker Maneuver - Scissors Cross
 Sky Striker Maneuver - Vector Blast
+Sky Striker Mecha - Adil Saber
 Sky Striker Mecha - Eagle Booster
 Sky Striker Mecha - Shark Cannon
 Sky Striker Mecha - Widow Anchor
@@ -9707,6 +9755,7 @@ Sky Striker Mecha Modules - Multirole
 Sky Striker Mecharmory - Hercules Base
 Sky Striker Mobilize - Engage!
 Sky Striker Mobilize - Linkage!
+Sky Striker Special Maneuver - Lemnisgate!
 Slacker Magician
 Slate Warrior
 Sleeping Lion
@@ -9971,6 +10020,7 @@ Spirit of the Pharaoh
 Spirit of the Pot of Greed
 Spirit of the Six Samurai
 Spirit of the Winds
+Spirit of Yubel
 Spirit Reaper
 Spirit Ryu
 Spirit Shield
@@ -10198,6 +10248,7 @@ Straynge Cat
 Straynge Clowder
 Straynge Magician
 Straynge Witch
+Stray Purrely Street
 Stream, Dragon Ruler of Droplets
 Stream of Elimination
 Strength in Unity
@@ -10407,11 +10458,13 @@ Surface
 Surfacing Big Jaws
 Surge Bolt Lizard
 Surgical Striker - H.A.M.P.
+Surgical Striker - S.P.E.C.T.R.A.
 Survival's End
 Survival Instinct
 Survival of the Fittest
 Survival Swordfish
 Susa Soldier
+Susurrus of the Sinful Spoils
 Suture Rebirth
 Svartalf of the Nordic Alfar
 Swallow's Nest
@@ -10573,6 +10626,7 @@ Takriminos
 Takriminos (Duel Links Rush Duel)
 Takuhee
 Talaya, Princess of Cherry Blossoms
+Tales of the White Forest
 Talismanic Seal Array
 Talisman of Spell Sealing
 Talisman of Trap Sealing
@@ -11223,6 +11277,7 @@ Trickstar Token
 Trickstar Trick
 Tricky Spell 4
 Tricky Token
+Tricorn the Cacophonous Concert
 Tricular
 Trident Dragion
 Trident Warrior
@@ -11982,6 +12037,7 @@ Wisel Guard 3
 Wisel Top
 Wisel Top 3
 Wiseman's Chalice
+Wishes for Eyes of Blue
 Wish of the Skysavior
 Witch's Apprentice
 Witchcrafter Collaboration
@@ -12009,6 +12065,7 @@ Wizard Buster Destruction Sword
 Wizened Dark Magician
 W Nebula Meteorite
 Wodan the Resident of the Forest
+Woes of the White Forest
 Wolf
 Wolf Axwielder
 Wolf in Sheep's Clothing
@@ -12250,6 +12307,7 @@ Yowie
 Yu-Jo Friendship
 Yubel
 Yubel - Terror Incarnate
+Yubel - The Loving Defender Forever
 Yubel - The Ultimate Nightmare
 Yuki-Musume, the Ice Mayakashi
 Yuki-Onna, the Ice Mayakashi
